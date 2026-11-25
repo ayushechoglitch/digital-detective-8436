@@ -1,12 +1,12 @@
 # The Digital Detective — Diwali Independent Learning Assignment
 
-**Student:** Ayush  
+**Student:** Ayush Nagar
 **Programme:** First Year BTech  
-**College:** Newton  
+**College:** Newton 
 **Branch:** Computer Science  
-**USN:** `[Add your USN privately if required; do not publish it unless your instructor permits it]`  
-**GitHub username:** `[Add your GitHub username]`  
-**Repository:** `digital-detective-XXXX` (replace `XXXX` with the last four digits of your USN)
+**USN:** 239268436
+**GitHub username:** ayushechoglitch  
+**Repository:** digital-detective-8436
 
 ## About this project
 This repository contains my work for *The Digital Detective*. The assignment explores computer fundamentals, Terminal operations, operating-system responsibilities, program execution, number systems, Git/GitHub and computer networks.
